@@ -108,6 +108,23 @@ export const projects = [
       "generateStaticParams for pre-built routes",
     ],
   },
+  {
+    title: "AI Study Assistant",
+    description:
+      "An AI-powered study assistant with real-time streaming responses, chat history, YouTube video recommendations and secure authentication.",
+    tech: ["Next.js 15", "Groq AI", "Prisma", "PostgreSQL", "NextAuth"],
+    github: "https://github.com/alisha1502/ai-study-assistant",
+    live: "https://ai-study-assistant-woad.vercel.app/",
+    emoji: "🤖",
+    highlights: [
+      "Real-time AI streaming responses with Groq",
+      "JWT authentication with NextAuth.js v5",
+      "PostgreSQL database with Prisma ORM",
+      "YouTube API for related video suggestions",
+      "Middleware for protected route handling",
+      "Server Actions for form submissions",
+    ],
+  },
 ];
 
 export const education = [
